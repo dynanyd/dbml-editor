@@ -1,0 +1,33 @@
+networks:
+
+  gate--app_net:
+    external: true
+
+services:
+
+  njs:
+    build:
+      context: ./njs/next-app
+      dockerfile: prod.Dockerfile
+    restart: always
+    env_file:
+      - ./njs/.env
+    networks:  # internal port 3000
+      - gate--app_net
+    stop_grace_period: 0s
+
+  njs-dev:
+    build:
+      context: ./njs/next-app
+      dockerfile: dev.Dockerfile
+    restart: always
+    env_file:
+      - ./njs/.env
+    networks:  # internal port 3000
+      - gate--app_net
+    volumes:
+      - ./njs/next-app/src:/app/src
+      - ./njs/next-app/public:/app/public
+      - ./njs/next-app/next.config.js:/app/next.config.js
+      - ./njs/next-app/tsconfig.json:/app/tsconfig.json
+    stop_grace_period: 0s
