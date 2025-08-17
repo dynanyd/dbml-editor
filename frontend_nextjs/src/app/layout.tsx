@@ -2,8 +2,11 @@ import type { Metadata } from "next";
 import "@/styles/globals.scss";
 
 export const metadata: Metadata = {
-  title: "Next.js App",
+  title: "dynanyd | explosively dynamic",
   description: "Minimal Next.js application",
+  icons: {
+    icon: "https://t3lls.com/data/media/icons/dynanyd.ico",
+  },
 };
 
 export default function RootLayout({
@@ -13,7 +16,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+      </body>
     </html>
   );
 }
