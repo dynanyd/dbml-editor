@@ -1,0 +1,124 @@
+.dock {
+  position: absolute;
+  z-index: 2;
+  inset: 0 auto 0 0;
+  display: flex;
+  max-width: 85vw;
+  overflow: hidden;
+  transition: width 180ms ease;
+}
+
+.tab {
+  display: flex;
+  flex: 0 0 42px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-right: 1px solid #343b46;
+  background: #1b2028;
+  color: #e6eef8;
+  cursor: pointer;
+}
+
+.tab span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+.tab:hover {
+  background: #262d37;
+}
+
+.tab:focus-visible,
+.resizeHandle:focus-visible {
+  outline: 2px solid #ff6b36;
+  outline-offset: -2px;
+}
+
+.panel {
+  position: relative;
+  flex: 0 0 auto;
+  height: 100%;
+  overflow: hidden;
+  border-right: 1px solid #343b46;
+  background: #171b22;
+  transition: width 180ms ease;
+}
+
+.panelHeader {
+  display: flex;
+  height: 2.75rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1rem;
+  border-bottom: 1px solid #303743;
+  color: #e6eef8;
+  font-size: 0.8rem;
+}
+
+.language {
+  color: #8994a3;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+}
+
+.code {
+  height: calc(100% - 2.75rem);
+  margin: 0;
+  padding: 0.8rem 0;
+  overflow: auto;
+  color: #d5dce6;
+  font: 0.82rem/1.8 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  tab-size: 2;
+}
+
+.line {
+  display: flex;
+  min-width: max-content;
+  padding-right: 1rem;
+  white-space: pre;
+}
+
+.lineNumber {
+  width: 3rem;
+  flex: 0 0 3rem;
+  padding-right: 1rem;
+  color: #626d7b;
+  text-align: right;
+  user-select: none;
+}
+
+.keyword { color: #ff8c66; }
+.attribute { color: #f5c16c; }
+.type { color: #83b9ff; }
+.string { color: #a8d884; }
+.number { color: #d8a0ff; }
+.comment { color: #7c8795; font-style: italic; }
+.punctuation { color: #abb5c2; }
+.identifier { color: #d5dce6; }
+
+.resizeHandle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 6px;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: col-resize;
+  touch-action: none;
+}
+
+.resizeHandle:hover {
+  background: rgb(255 107 54 / 55%);
+}
+
+@media (max-width: 520px) {
+  .dock {
+    max-width: 92vw;
+  }
+}
