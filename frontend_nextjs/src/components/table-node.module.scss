@@ -1,0 +1,40 @@
+.table {
+  width: 18rem;
+  overflow: hidden;
+  border: 1px solid #424b58;
+  border-radius: 0.6rem;
+  background: #1b2028;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 28%);
+  color: #e6eef8;
+}
+
+.tableName {
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid #424b58;
+  background: #252c36;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.fields {
+  padding: 0.4rem 0;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 1rem;
+  font: 0.8rem/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.fieldName {
+  color: #d5dce6;
+}
+
+.fieldType {
+  color: #83b9ff;
+  font-size: 0.72rem;
+}

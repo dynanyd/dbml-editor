@@ -1,0 +1,25 @@
+.canvas {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: #11151b;
+}
+
+.surface {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(#343b46 1px, transparent 1px);
+  background-position: center;
+}
+
+.diagram {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  transform-origin: center;
+  transition: transform 120ms ease-out;
+}

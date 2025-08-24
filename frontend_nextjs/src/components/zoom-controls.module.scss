@@ -1,0 +1,49 @@
+.controls {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border: 1px solid #343b46;
+  border-radius: 999px;
+  background: #1b2028;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 20%);
+}
+
+.button {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #e6eef8;
+  font: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.button:hover:not(:disabled) {
+  background: #303743;
+}
+
+.button:focus-visible {
+  outline: 2px solid #ff6b36;
+  outline-offset: 1px;
+}
+
+.button:disabled {
+  color: #6d7683;
+  cursor: default;
+}
+
+.zoom {
+  min-width: 3.25rem;
+  color: #e6eef8;
+  font-size: 0.8rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
